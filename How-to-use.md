@@ -1,4 +1,4 @@
-1./ Create folder structure
-2./ Decide input 
-3./ Edit config file
-4./ Use launchcontainers
+1. Create folder structure
+1. Decide input 
+1. Edit config file
+1. Use launchcontainers
