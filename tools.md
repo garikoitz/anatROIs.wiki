@@ -1,33 +1,17 @@
-# Installation Procedure
+# Available tools
 
-There are four ways to run (and hence install) RTP:
+We already packed several segmentation tools in anatROIs.
+With these tools, it is possible to obtain several different ROIs out of the box.
 
-## Docker container
-* Install a docker client in your machine
-* Launch these commands:
-```
-docker pull garikoitz/anatrois
-docker pull garikoitz/rtppreproc
-docker pull garikoitz/rtp-pipeline
-```
+## Existing tools for parcellation and segmentation
+1. Hippocampal segmentation (Freesurfer: add link and citation))
+1. Thalamic segmentation (Freesurfer: add link and citation))
+1. Brainstem segmentation (Freesurfer: add link and citation))
+1. Neuropythy: visual cortex parcellation (add link and citation)
+1. aparc2009 parcellation (Freesurfer: add link and citation))
 
-### Notes about Docker in Windows
-(Mengxing please edit this)
-
-## Singularity
-Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity.
-What we usually do to create singularity images is:
-* Login to the HPC Cluster
-* Module add <latest singularity version>
-* `mkdir path/to/where/you want/to/store/your singularity images`
-* `$ cd to/that/path`
-* `$ singularity ./nameOfContainer_versionOfContainer.sif docker://garikoitz/nameOfContainer:versionOfContainer`
-
-## As part of the Flywheel platform
-* Requires a paid Flywheel account, usually provided by your institution.
-* If not available in the drop-down analysis gear list, ask your administration to install it.
-
-## Directly within Matlab
-Everything inside the containers can be run natively. This means that you will need to have all the software that we install in the container installed in your machine (for example MRtrix, ANTs, Python or Matlab). Once you do that, you can:
-* Git clone the repositories, prepare the input data and config files and run the RTP() function.
-* WE DON'T RECOMMEND THIS PATH. There are other dependencies that we control on the Docker containers that can't be controlled. The libraries will be different, different version in all softwares...
+## Create your own parcellations
+You can add new parcellation files as annotation files and anatROIs will obtain the individual subjects space volumetric gray-matter ROIs for you. They can be:
+* Existing atlas in Freesurfer's fsaverage space you download
+* Manual drawings you do in top of Freesurfer's inflated fsaverage brain
+* ROIs you obtained from fMRI analyses

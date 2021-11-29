@@ -8,11 +8,11 @@ This container runs Freesurfer, and a set of other components to create ROIs.
 #### Input
 One of:
 1. T1 nifti image
-1. Already processed full freesurfer pipeline
+1. Already processed full freesurfer pipeline (zipped)
 
-Optional:
+Optional (if the folder and file are there, the container will use them):
 1. Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space
-1. Zip file containing surface ROIs in fsaverage: they will be converted to individual subject space
+1. Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
 
 #### Output
 Freesurfer's standard output + a folder with a set of ROIs. Most importantly, it will generate a file called `fs.zip` that is required as an input to RTP-pipeline. `fs.zip` can be created in this container, or
@@ -22,13 +22,9 @@ if it is required (because we want to create the ROIs manually, for example) it 
 
 Main components of the container:
 1. Freesurfer 7.1.1 version (add link and citation)
-1. Tools to obtain ROIs (by segmentation or other means)[see here](tools)
-1. Existing MNI atlases we already included in the tool: [see here](atlases)
+1. Tools to obtain ROIs (by segmentation or other means) [[see here](tools)]
+1. Existing MNI atlases we already included in the tool [[see here](atlases)]
 
-2. Hippocampal and Thalamic segmentation (add link and citation)
-3. Neuropythy (add link and citation)
-4. Cerebellum atlas (add link and citation)
-5. Mori atlas ROIs (add link and citation)
 
 ## More documentation
 * [Installation](Installation)
