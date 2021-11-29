@@ -1,4 +1,4 @@
-# How to use RTP-pipeline
+# How to use anatROIs
 
 ## Input files
 The input files need to be sorted in independent folders. We recommend that you create a `basedir` directory and store all subject information there. Inside `basedir`, create the `input` and `output` folders.
