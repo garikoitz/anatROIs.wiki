@@ -1,11 +1,12 @@
 # Installation Procedure
 
-There are four ways to run (and hence install) RTP:
+There are four ways to run (and hence install) anatROIs:
 
 ## Docker container
-* Install a docker client in your machine
+* Install a docker client in your machine, see [Docker installation](https://docs.docker.com/engine/install/).
 * Launch the command: `docker pull garikoitz/anatrois`
-* We tested in Linux and macos [Notes about Docker in Windows: (Mengxing please edit this)]
+* We tested in Linux and MacOS
+
 
 ## Singularity
 Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity.
@@ -13,10 +14,10 @@ Our containers have been tested in Singularity, usually no further adjustments a
 
 What we usually do to create singularity images is:
 * Login to the HPC Cluster
-* Module add `<latest singularity version>` (check writing `module avail` in the command line)
+* module load singularity<version>
 * `$ mkdir path/to/where/you/want/to/store/your_singularity_images`
 * `$ cd path/to/where/you/want/to/store/your_singularity_images`
-* `$ singularity ./nameOfContainer_versionOfContainer.sif docker://garikoitz/nameOfContainer:versionOfContainer`
+* `$ singularity ./anatROIs_<version>.sif docker://garikoitz/anatROIs:<version>`
 
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
