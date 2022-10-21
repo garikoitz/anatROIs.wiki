@@ -16,7 +16,7 @@ Optional (if the folder and file are there, the container will use them):
 
 #### Output
 1. recon-all standard output
-2. `fs.zip` (this will be used for [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline)
+2. `fs.zip` (this will be used for [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline))
 3. others
 
 Main components of the container:
