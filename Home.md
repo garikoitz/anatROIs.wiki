@@ -15,10 +15,9 @@ Optional (if the folder and file are there, the container will use them):
 2. Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
 
 #### Output
-Freesurfer's standard output + a folder with a set of ROIs. Most importantly, it will generate a file called `fs.zip` that is required as an input to RTP-pipeline. `fs.zip` can be created in this container, or
-if it is required (because we want to create the ROIs manually, for example) it can be created locally. The folder should contain a folder called `fs/` in the base, and nothing else. In the `fs` folder there will be two things:
-1. brainmask.nii.gz, aparc+aseg.nii.gz (required) and other optional files.
-2. a folder called `ROIs`: in this folder all the binary nifti ROIs will be stored.
+1. recon-all standard output
+2. `fs.zip` (this will be used for [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline)
+3. others
 
 Main components of the container:
 1. [Freesurfer 7.3.2](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads)
