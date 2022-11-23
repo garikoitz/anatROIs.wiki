@@ -4,7 +4,7 @@ There are four ways to run (and hence install) anatROIs:
 
 ## Docker container
 * Install a docker client in your machine, see [Docker installation](https://docs.docker.com/engine/install/).
-* Launch the command: `docker pull garikoitz/anatrois`
+* Launch the command: `docker pull garikoitz/anatrois:<version>`
 * We tested in Linux and MacOS
 
 
