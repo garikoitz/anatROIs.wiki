@@ -17,7 +17,7 @@ What we usually do to create singularity images is:
 * module load singularity<version>
 * `$ mkdir path/to/where/you/want/to/store/your_singularity_images`
 * `$ cd path/to/where/you/want/to/store/your_singularity_images`
-* `$ singularity ./anatROIs_<version>.sif docker://garikoitz/anatROIs:<version>`
+* `$ singularity build ./anatROIs_<version>.sif docker://garikoitz/anatROIs:<version>`
 
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
