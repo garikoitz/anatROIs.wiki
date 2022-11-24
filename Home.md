@@ -13,13 +13,14 @@ This container runs Freesurfer, and a set of other components to create ROIs.
 1. Existing MNI atlases we already included in the tool [[see here](atlases)]
 
 ### Inputs
-One of either:
+#### One of either:
 - T1 nifti image \
----or---
+-------or-------
 - Already processed full freesurfer pipeline (zipped)
 
-Optional (if the folder and file are there, the container will use them):
+#### Optional (if the folder and file are there, the container will use them):
 - Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space
+-------or-------
 - Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
 
 ### Outputs
