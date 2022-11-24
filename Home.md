@@ -14,9 +14,9 @@ This container runs Freesurfer, and a set of other components to create ROIs.
 
 ### Inputs
 #### One of either:
-- T1 nifti image \
+1. T1 nifti image \
 -or-
-- Already processed full freesurfer pipeline (zipped)
+2. Already processed full freesurfer pipeline (zipped)
 
 #### Optional (if the folder and file are there, the container will use them):
 - Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space \
@@ -24,9 +24,9 @@ This container runs Freesurfer, and a set of other components to create ROIs.
 - Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
 
 ### Outputs
-1. recon-all standard output
+1. Recon-all standard output
 2. `fs.zip` (this will be used for [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline))
-3. others
+3. Others
 
 
 ## More documentation
