@@ -15,12 +15,12 @@ This container runs Freesurfer, and a set of other components to create ROIs.
 ### Inputs
 One of either:
 - T1 nifti image \
-or
+---or---
 - Already processed full freesurfer pipeline (zipped)
 
 Optional (if the folder and file are there, the container will use them):
-1. Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space
-2. Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
+- Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space
+- Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
 
 ### Outputs
 1. recon-all standard output
