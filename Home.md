@@ -1,4 +1,4 @@
-# anatROIs (draft)
+# anatROIs
 
 RTP2-anatROIs processes the subject’s anatomical T1w nifti image to obtain ROIs that will later be used in tractography ([RTP-preproc](https://github.com/garikoitz/RTP-preproc) and [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline)). The input of this step is the subject’s T1w file (native space) and ROIs defined in MNI space; the output is a segmented T1w image and ROIs of interest in individual subject T1w space. AnatROIs provides many predefined ROIs, and it is possible to extend it in multiple ways.
 
