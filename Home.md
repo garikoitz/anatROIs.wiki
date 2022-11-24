@@ -7,7 +7,12 @@ If starting with DICOM files (directly from the scanner), [HeuDiConv](https://he
 ## Structural preprocessing and ROI creation
 This container runs Freesurfer, and a set of other components to create ROIs.
 
-#### Input
+### Main components of the container:
+1. [Freesurfer 7.3.2](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads)
+2. Tools to obtain ROIs (by segmentation or other means) [[see here](tools)]
+1. Existing MNI atlases we already included in the tool [[see here](atlases)]
+
+### Inputs
 One of:
 1. T1 nifti image
 2. Already processed full freesurfer pipeline (zipped)
@@ -16,15 +21,10 @@ Optional (if the folder and file are there, the container will use them):
 1. Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space
 2. Zip file containing surface ROIs in fsaverage (annotations): they will be converted to individual subject space
 
-#### Output
+### Outputs
 1. recon-all standard output
 2. `fs.zip` (this will be used for [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline))
 3. others
-
-Main components of the container:
-1. [Freesurfer 7.3.2](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads)
-2. Tools to obtain ROIs (by segmentation or other means) [[see here](tools)]
-1. Existing MNI atlases we already included in the tool [[see here](atlases)]
 
 
 ## More documentation
