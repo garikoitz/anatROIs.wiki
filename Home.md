@@ -2,7 +2,7 @@
 
 RTP2-anatROIs processes the subject’s anatomical T1w nifti image to obtain ROIs that will later be used in tractography ([RTP-preproc](https://github.com/garikoitz/RTP-preproc) and [RTP-pipeline](https://github.com/garikoitz/RTP-pipeline)). The input of this step is the subject’s T1w file (native space) and ROIs defined in MNI space; the output is a segmented T1w image and ROIs of interest in individual subject T1w space. AnatROIs provides many predefined ROIs, and it is possible to extend it in multiple ways.
 
-If starting with DICOM files (directly from the scanner), [HeuDiConv](https://heudiconv.readthedocs.io/en/latest/index.html) can be used to convert DICOM files to nifti files and transform them into BIDS format ([Gorgolewski et al., 2016](https://www.nature.com/articles/sdata201644)).
+If starting with DICOM files (directly from the scanner), [HeuDiConv](https://heudiconv.readthedocs.io/en/latest/index.html) can be used to convert the DICOMs to nifti files and transform them into BIDS format ([Gorgolewski et al., 2016](https://www.nature.com/articles/sdata201644)).
 
 ## Structural preprocessing and ROI creation
 This container runs Freesurfer, and a set of other components to create ROIs.
@@ -13,9 +13,10 @@ This container runs Freesurfer, and a set of other components to create ROIs.
 1. Existing MNI atlases we already included in the tool [[see here](atlases)]
 
 ### Inputs
-One of:
-1. T1 nifti image
-2. Already processed full freesurfer pipeline (zipped)
+One of either:
+- T1 nifti image \
+or
+- Already processed full freesurfer pipeline (zipped)
 
 Optional (if the folder and file are there, the container will use them):
 1. Zip file containing volumetric ROIs in MNI: they will be converted to individual subject space
