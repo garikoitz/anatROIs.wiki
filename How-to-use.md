@@ -1,8 +1,14 @@
 # How to use anatROIs
 
+## Prerequisite ##
 * You *MUST* read and agree to the license agreement and [register with MGH before you use the software](https://surfer.nmr.mgh.harvard.edu/registration.html).
 * Once you get your license you can **edit the `example_config.json` file to include your license details before you build the container**. Without a license the execution of the code will fail.
 * This image is built with the Matlab MCRv97 (2019b) included. The MCR is required to run the optional Hippocampal Subfields and Brainstem Structures processing
+
+### Inputs ###
+
+
+### Outputs ###
 
 
 ## Configuration Options ##
@@ -15,7 +21,7 @@ This Gear is designed to run within [Flywheel](https://flywheel.io), however you
 ### Using Docker ###
 ```
 docker run --rm -ti \
-    -v </path/to/input/data>:/input/flywheel/v0/input \
+    -v </path/to/input/data>:/input/flywheel/v0/input/anatomical \
     -v </path/for/output/data>:/output \
     -v </path/for/example_config.json>:/flywheel/v0/config.json
     garikoitz/anatROIs:<version-tag>
@@ -25,13 +31,13 @@ docker run --rm -ti \
 ```
 singularity run -e --no-home \
     --bind /scratch:/scratch \
-    --bind </path/to/input/data>:/input/flywheel/v0/input:ro \
+    --bind </path/to/input/data>:/input/flywheel/v0/input/anatomical:ro \
     --bind </path/for/output/data>:/output \
     --bind </path/for/example_config.json>:/flywheel/v0/config.json
     garikoitz/anatROIs:<version-tag>
 ```
 
 ## Usage Notes ##
-* You must mount the directory (using the `-v` flag in Docker, or `--bind` in Singularity) which contains your anatomical data (nifti) in the container at `/input/flywheel/v0/input` and also mount the directory where you want your output data stored at `/output`, see the example above.
+* You must mount the directory (using the `-v` flag in Docker, or `--bind` in Singularity) which contains your anatomical data (nifti) in the container at `/input/flywheel/v0/input/anatomical` and also mount the directory where you want your output data stored at `/output`, see the example above.
 
 * Configuration options (including the license key) must be set in the `example_config.json` file **before building** the container.
