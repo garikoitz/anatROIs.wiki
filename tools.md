@@ -4,11 +4,11 @@ We already packed several segmentation tools in anatROIs.
 With these tools, it is possible to obtain several different ROIs out of the box.
 
 ## Existing tools for parcellation and segmentation
-1. Hippocampal segmentation (Freesurfer: add link and citation))
-1. Thalamic segmentation (Freesurfer: add link and citation))
-1. Brainstem segmentation (Freesurfer: add link and citation))
-1. Neuropythy: visual cortex parcellation (add link and citation)
-1. aparc2009 parcellation (Freesurfer: add link and citation))
+1. [Hippocampal segmentation](https://surfer.nmr.mgh.harvard.edu/fswiki/HippocampalSubfields)
+2. [Thalamic segmentation]((https://freesurfer.net/fswiki/ThalamicNuclei))
+3. [Brainstem segmentation](https://surfer.nmr.mgh.harvard.edu/fswiki/BrainstemSubstructures)
+4. [Neuropythy](https://github.com/noahbenson/neuropythy): visual cortex parcellation
+5. [aparc2009 parcellation](https://surfer.nmr.mgh.harvard.edu/fswiki/CorticalParcellation)
 
 ## Create your own parcellations
 You can add new parcellation files as annotation files and anatROIs will obtain the individual subjects space volumetric gray-matter ROIs for you. They can be:
