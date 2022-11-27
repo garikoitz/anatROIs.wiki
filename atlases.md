@@ -40,6 +40,9 @@ If you want to use your own ROIs, you can draw them in MNI space (they should be
 ## Other cortical and subcortical atlases
 We included several other atlases that will create ROIs that you can later use in RTPpipeline or fMRI or in any part of your analysis pipeline.
 
-* HCP Atlas (add citation)
-* Ceebellum Atlas (add citation)
-* Wang Atlas (add citation)
+* [HCP Atlas](https://www.nature.com/articles/nature18933)
+* [Wang Atlas](https://pubmed.ncbi.nlm.nih.gov/25452571/)
+* [Hippocampal](https://surfer.nmr.mgh.harvard.edu/fswiki/HippocampalSubfields) and [Thalamic](https://freesurfer.net/fswiki/ThalamicNuclei) segmentation 
+* [Neuropythy](https://github.com/noahbenson/neuropythy)
+* [Cerebellum](https://www.diedrichsenlab.org/imaging/suit.htm) atlas 
+* [Mori atlas](https://www.elsevier.com/books/mri-atlas-of-human-white-matter/mori/978-0-444-51741-8) ROIs
