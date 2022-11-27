@@ -5,7 +5,7 @@ With these tools, it is possible to obtain several different ROIs out of the box
 
 ## Existing tools for parcellation and segmentation
 1. [Hippocampal segmentation](https://surfer.nmr.mgh.harvard.edu/fswiki/HippocampalSubfields)
-2. [Thalamic segmentation]((https://freesurfer.net/fswiki/ThalamicNuclei))
+2. [Thalamic segmentation](https://freesurfer.net/fswiki/ThalamicNuclei)
 3. [Brainstem segmentation](https://surfer.nmr.mgh.harvard.edu/fswiki/BrainstemSubstructures)
 4. [Neuropythy](https://github.com/noahbenson/neuropythy): visual cortex parcellation
 5. [aparc2009 parcellation](https://surfer.nmr.mgh.harvard.edu/fswiki/CorticalParcellation)
